@@ -3,6 +3,8 @@ title: The college money calendar
 description: Every money deadline in the college year, in the order it arrives, with what to do at each one and the tool that answers it. The aid letter should be the last surprise, not the first.
 summary: The admissions calendar is well known. The money has a calendar too, set by Congress and the Department of Education rather than by any school, and nobody writes it down. Here it is, month by month, with the tool that answers each date before it arrives.
 date: 2026-09-08
+updated: 2026-12-06
+updated_note: The auto pay rate cut now closes December 31, 2026, not September 30.
 hero: guide-hero-college-money-calendar-dorm-klein4b.png
 ---
 
@@ -14,12 +16,12 @@ This guide puts the dates in order and names, for each one, the tool on this sit
 | --- | --- | --- |
 | October 1 | The FAFSA opens for the next school year | Know your federal number before you file |
 | November | Early decision deadlines at the schools that offer it | Price the school before you sign anything binding |
+| December 31, 2026 | Auto pay rate cut enrollment closes | One form with the servicer |
 | January | Income-driven payments reset to new poverty guidelines | Only if someone in the house is already repaying |
 | January to March | Priority deadlines set by colleges and by states | The one that binds is not the federal one |
 | March and April | Aid letters arrive | Put each letter into the calculator, then appeal |
 | May 1 | The reply date | The money decision is made here, not in March |
 | July 1 | Rates, caps and plans change for the year | Know which side of the date your loan falls on |
-| September 30, 2026 | Auto pay rate cut enrollment closes | One form with the servicer |
 | Six months after leaving school | The first payment | Pick the plan with the numbers, not the default |
 
 ## October 1: the FAFSA opens
@@ -33,6 +35,10 @@ The form's answer is the Student Aid Index, the number every college starts from
 Early decision deadlines fall in November at most of the schools that offer it, and early decision is a commitment. A family that signs it has agreed to attend before any aid letter exists. The only price a family has at that point is the one it worked out for itself.
 
 That is the month to run the school's own net price calculator and to price the school against the family's residency. [The school search](/?tool=schools&from=guide) prices every college at the rate the family would actually pay, in-state or out-of-state, and lists the school's net price calculator beside it. Nothing binding should be signed in November against a sticker price.
+
+## December 31, 2026: the auto pay rate cut
+
+Enrolling in auto pay has always taken 0.25 percentage points off a federal loan's rate. From July 1, 2026 the Department adds a temporary 0.75 points, a full point in all, on Direct Loans disbursed on or after July 1, 2012, through June 30, 2028. Borrowers already on auto pay get it without doing anything. Everyone else has until 11:59 p.m. Eastern on December 31, 2026 to enroll with their servicer. The Department first set the close at September 30 and moved it the day before. It applies on every plan, and it is the only date on this calendar that needs one form and nothing else.
 
 ## January: the numbers underneath everything reset
 
@@ -71,10 +77,6 @@ One rule for this day: [the private loan that fills a gap is worse money](/guide
 Federal student loan rules turn over on July 1. The interest rate for the coming year applies to loans disbursed from that day. The borrowing caps above have applied to new loans since July 1, 2026, the same day the Repayment Assistance Plan became the income-driven plan for new borrowers and Grad PLUS ended. [What RAP charges, and what the plans it replaced charged](/guides/repayment-plans-2026-what-changed), is a guide of its own.
 
 July 1 matters twice more. Families whose student was enrolled on June 30, 2026 and already had a Direct loan for that same program, in a parent's name or the student's own, keep the old borrowing rules for the lesser of three more academic years or what is left of the program, so which side of the date a loan fell on decides whether the caps apply at all. And on July 1, 2028, the PAYE and ICR plans close; borrowers still on them have to have chosen another plan by then. [The plan-switching guide](/guides/switching-repayment-plans-2026) covers what carries across and what does not.
-
-## September 30, 2026: the auto pay rate cut
-
-Enrolling in auto pay has always taken 0.25 percentage points off a federal loan's rate. From July 1, 2026 the Department adds a temporary 0.75 points, a full point in all, on Direct Loans disbursed on or after July 1, 2012, through June 30, 2028. Borrowers already on auto pay get it without doing anything. Everyone else has until September 30, 2026 to enroll with their servicer. It applies on every plan, and it is the only date on this calendar that needs one form and nothing else.
 
 ## Six months after leaving school: the first payment
 

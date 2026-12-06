@@ -48,9 +48,9 @@ The 2027-28 FAFSA opens on October 1, 2026 and reads the family's 2025 tax retur
 
 | When | What |
 | --- | --- |
-| September 30, 2026 | Last day to enroll in auto pay for the 1 point rate cut, if a parent or sibling already has federal loans |
 | October 1, 2026 | The 2027-28 FAFSA opens |
 | November 2026 | Early decision deadlines at the schools that offer it, before any aid letter |
+| December 31, 2026 | Last day to enroll in auto pay for the 1 point rate cut, if a parent or sibling already has federal loans |
 | March and April 2027 | Aid letters |
 | May 1, 2027 | The reply date |
 | July 1, 2027 | The interest rate for the year applies to loans disbursed from this day |
