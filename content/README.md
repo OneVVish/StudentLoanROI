@@ -72,6 +72,10 @@ Three things to know before writing one:
 - **No words in the picture.** The headline is live text below it. Baked-in
   text scales with the column instead of reflowing, and diffusion models
   render letterforms badly.
+  **One deliberate exception:** `student-loan-defaults-record`'s hero
+  carries "FINAL NOTICE", "OVERDUE" and "PAST DUE" stamped on envelopes,
+  by the author's choice on 2026-12-14. It is the author's Gemini image,
+  checked letter by letter at full size before it shipped. Not a precedent.
 - **No tint, ever.** The photograph is shown as itself: no scrim, no gradient,
   no filter. Contrast is a question about the type below the picture, not
   about the picture. See the note in `infra/build_site.py`'s `ARTICLE_CSS`.

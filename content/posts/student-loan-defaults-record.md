@@ -3,6 +3,7 @@ title: A record 9.8 million in default: who got there, what it costs, and the tw
 description: Federal student loan defaults reached 9.8 million recipients and $250.4 billion in September 2026. Who defaulted, what collection takes, and how rehabilitation and consolidation work.
 summary: Defaults hit a record 9.8 million in September. Collection is paused, not cancelled, and the second chance at rehabilitation is dated July 2027.
 date: 2026-12-14
+hero: guide-hero-student-loan-defaults-record-gemini.png
 ---
 
 On September 30, 2026, Federal Student Aid counted 9.8 million recipients holding $250.4 billion of federal student loans in default. Both figures are the highest in the quarterly series FSA publishes. A year earlier the count was 5.2 million and the balance $117.3 billion, so the dollars in default more than doubled in twelve months. They now make up about 15 percent of the money FSA manages.
