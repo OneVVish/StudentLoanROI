@@ -92,6 +92,10 @@ Plain-English explainers on the 2026 federal loan rules and what a
 degree costs, indexed at https://worthmydegree.com/guides. Each one
 ends at the calculator.
 
+- [A record 9.8 million in default: who got there, what it costs, and the two ways out](https://worthmydegree.com/guides/student-loan-defaults-record):
+  Federal student loan defaults reached 9.8 million recipients and
+  $250.4 billion in September 2026. Who defaulted, what collection
+  takes, and how rehabilitation and consolidation work.
 - [After the SAVE deadline: the plan you land on, and how to leave it](https://worthmydegree.com/guides/after-the-save-deadline):
   A SAVE borrower who does not pick a plan is moved to a fixed one.
   Which plan that is, why the payment can be higher than the ten-year
