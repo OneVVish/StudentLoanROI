@@ -24664,17 +24664,26 @@ def render_existing_loan_comparison(always_open: bool = False) -> None:
                 "**If you're on SAVE, a clock may already be running.** "
                 "Servicers began sending notices to leave SAVE on or around "
                 "July 1, 2026, and the notice starts a 90-day window to "
-                "choose a plan. Miss it and you are enrolled automatically "
-                "into Standard or the new Tiered Standard, "
-                f"{fmt_money_md(_std_fed['monthly_payment'])} and "
-                f"{fmt_money_md(_tiered_fed['monthly_payment'])} a month on "
-                "your federal balance"
-                + ((" (your private loan" + ("s are" if len(priv_loans) > 1
+                "choose a plan. Miss it and you are placed on a fixed plan. "
+                "For loans made before July 1, 2026 that is the 10-year "
+                f"Standard, {fmt_money_md(_std_fed['monthly_payment'])} a "
+                "month on your federal balance, or for a consolidation loan "
+                "a standard plan of up to 30 years set by the balance; Tiered "
+                f"Standard, {fmt_money_md(_tiered_fed['monthly_payment'])}, "
+                "applies only if you have a Direct Loan made on or after "
+                "July 1, 2026 (34 CFR 685.210(a)(2))"
+                + ((". Your private loan" + ("s are" if len(priv_loans) > 1
                                              else " is")
-                    + " unchanged either way)") if priv_loans else "")
-                + ". Neither is income-driven and neither forgives "
+                    + " unchanged either way") if priv_loans else "")
+                + ". None of these is income-driven and none forgives "
                 "anything, so the automatic outcome is the one that ignores "
-                "your income. **The window runs from your servicer's notice, "
+                "your income. The 10-year term counts from when the loan "
+                "first entered repayment, so it can be shorter and the "
+                "payment higher than shown here, and you can still move to "
+                "an income-driven plan at any time. "
+                f"[What the automatic plan costs, and how to leave it]"
+                f"({guides_url('after-the-save-deadline')}). "
+                "**The window runs from your servicer's notice, "
                 "not a fixed national date.** Check yours rather than this "
                 "page. Sources: TICAS, *Upcoming Changes to Income-Driven "
                 "Repayment Plans*, for the 90-day window; the National "
@@ -31759,8 +31768,10 @@ happens, which the page states in the terms of the visitor's own figures.
 
 Servicers issue a notice to
 leave SAVE that starts a 90-day window to choose a plan; a borrower who does
-not choose is enrolled automatically into Standard or the new Tiered Standard.
-Both are fixed-payment plans that forgive nothing, so the automatic outcome is
+not choose is placed on a fixed plan: the 10-year Standard, or for a
+consolidation loan the consolidation standard plan of up to 30 years, and Tiered
+Standard only for a borrower with a Direct Loan made on or after July 1, 2026
+(34 CFR 685.210(a)(2)). All are fixed-payment plans that forgive nothing, so the automatic outcome is
 the one that ignores income. This app states the window but deliberately prints
 no date: the source describes it as "the 90-day period communicated by their
 servicer", which is per-borrower, and a fixed national date would claim a
