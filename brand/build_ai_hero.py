@@ -128,6 +128,21 @@ PROMPTS = {
         "warm colour, quiet and still. No text, no labels, no signs, no "
         "logos, no people.",
         20261118, 4),
+    "after-the-save-deadline": (
+        # A deadline that has quietly passed: an empty desk by a rainy window
+        # at night. No paper, phone or calendar, all of which draw writing.
+        # THE PUBLISHED HERO IS NOT THIS RENDER: the author supplied a Gemini
+        # image of the same scene (with a figure at the desk), composed
+        # through compose_hero as guide-hero-after-the-save-deadline-gemini.png.
+        # Re-running this entry writes the klein4b file and does not touch it.
+        "A small apartment desk by a tall window at night, a single warm "
+        "desk lamp switched on, a potted green plant beside it, rain "
+        "streaking the glass with blurred city lights behind, an empty "
+        "wooden chair pushed in, nobody in frame. Documentary photography, "
+        "muted cool colour with one warm light, quiet and still. No text, "
+        "no writing, no paper, no phone, no screens, no calendar, no "
+        "labels, no logos, no people.",
+        20261213, 4),
     "masters-and-doctorate-after-grad-plus": (
         # The guide is about graduate school priced against a fixed federal
         # limit, so the picture is a seminar room after class: chairs pushed
