@@ -6871,8 +6871,11 @@ def edge_landings(usage_df, tz: str = TRAFFIC_REPORT_TZ):
                     .str.startswith(LANDING_ACTION_PREFIX)]
     if rows.empty or "timestamp" not in rows.columns:
         return rows, []
+    # Floor in UTC, THEN convert: flooring in local time raises on the
+    # DST fall-back hour (2026-11-01 01:xx Pacific happens twice), which
+    # took down the admin page. Minute buckets are identical either way.
     minute = (pd.to_datetime(rows["timestamp"], utc=True, errors="coerce")
-              .dt.tz_convert(tz).dt.floor("min"))
+              .dt.floor("min").dt.tz_convert(tz))
     counts = minute.value_counts()
     busts = counts[counts > LANDING_BURST_PER_MINUTE]
     if busts.empty:
